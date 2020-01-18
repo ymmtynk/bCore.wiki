@@ -12,4 +12,6 @@
 ・2.4　[bCoreモジュール用物理コントローラー bDriverM5](https://github.com/ymmtynk/bDriverM5)　※別リポジトリに移動
 
 # 3. bCoreを買う
-・3.1　[スイッチサイエンス　マーケットプレイス　Vagabond Wokrs](https://www.switch-science.com/catalog/list/624/)
+・3.1　[スイッチサイエンス　マーケットプレイス　Vagabond Wokrs](https://www.switch-science.com/catalog/list/624/)　※外部サイトに移動  
+
+
