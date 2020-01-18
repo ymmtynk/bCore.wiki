@@ -3,7 +3,7 @@
 ・1.2　[bCore1.1](http://vagabondworks.jp/blog-entry-153.html)　※外部サイトに移動  
 ・1.3　[bCore2](http://vagabondworks.jp/blog-entry-186.html)　※外部サイトに移動  
 ・1.4　[bCoreMX](http://vagabondworks.jp/blog-entry-188.html)　※外部サイトに移動  
-・1.5　[bCore3](https://github.com/ymmtynk/bCore/wiki/1.5%E3%80%80bCore3)
+・1.5　[bCore3](https://github.com/ymmtynk/bCore/wiki/1.5%E3%80%80bCore3)  
 ・1.6　[bCore3β]()    
   
 # 2. bCoreアプリを作る、使う
