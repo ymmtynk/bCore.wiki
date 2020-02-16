@@ -18,4 +18,6 @@
 ## 3. bCoreを買う
 ・3.1　[スイッチサイエンス　マーケットプレイス　Vagabond Wokrs](https://www.switch-science.com/catalog/list/624/)　※外部サイトに移動  
 
-
+## 4. bCoreについて聞く
+ twitterアカウントは　[@bCoreBLE](https://twitter.com/bCoreBLE)
+ ハッシュタグは #bCoreBLE です。  
