@@ -8,7 +8,8 @@
 ・1.4　[bCoreMX](http://vagabondworks.jp/blog-entry-188.html)　※外部サイトに移動  
 ・1.5　[bCore3](https://github.com/ymmtynk/bCore/wiki/1.5%E3%80%80bCore3)  
 ・1.6　[bCore3β](https://github.com/ymmtynk/bCore/wiki/1.6%E3%80%80bCore3%CE%B2)    
-  
+・1.7　[bCore4](https://github.com/ymmtynk/bCore/wiki/1.7%E3%80%80bCore4)    
+ 
 ## 2. bCoreアプリを作る、使う
 ・2.1　[bCore Service/Characteristic仕様](https://github.com/ymmtynk/bCore/wiki/2.1.%E3%80%80bCore-Service-Characteristic%E4%BB%95%E6%A7%98)  
 ・2.2　[iOSアプリ　bDriverの操作方法](https://github.com/ymmtynk/bCore/wiki/2.2%E3%80%80iOS%E3%82%A2%E3%83%97%E3%83%AA%E3%80%80bDriver%E3%81%AE%E6%93%8D%E4%BD%9C%E6%96%B9%E6%B3%95)  
