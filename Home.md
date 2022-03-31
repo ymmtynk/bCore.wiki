@@ -8,7 +8,7 @@
 ・1.4　[bCoreMX](http://vagabondworks.jp/blog-entry-188.html)　※外部サイトに移動  
 ・1.5　[bCore3](https://github.com/ymmtynk/bCore/wiki/1.5_bCore3)  
 ・1.6　[bCore3β](https://github.com/ymmtynk/bCore/wiki/1.6_bCore3β)    
-・1.7　[bCore4](https://github.com/ymmtynk/bCore/wiki/1.7_bCore4)    
+・1.7　[bCore4](https://github.com/ymmtynk/bCore/wiki/1.7_bCore4)  ←現行機(2022/04-)  
  
 ## 2. bCoreアプリを作る、使う
 ・2.1　[bCore Service/Characteristic仕様](https://github.com/ymmtynk/bCore/wiki/2.1._bCoreServiceCharacteristic)  
