@@ -14,7 +14,7 @@
 ・2.1　[bCore Service/Characteristic仕様](https://github.com/ymmtynk/bCore/wiki/2.1._bCoreServiceCharacteristic)  
 ・2.2　[iOSアプリ　bDriverの操作方法](https://github.com/ymmtynk/bCore/wiki/2.2_bDriver(iOS_App))  
 ・2.3　[iOSアプリ　bDriverMXの操作方法](https://github.com/ymmtynk/bCore/wiki/2.3_bDriverMX(iOS_App))  
-・2.4　[物理コントローラー bDriverM5](https://github.com/ymmtynk/bDriverM5)　※別リポジトリに移動
+・2.4　[物理コントローラー bDriverM5](https://github.com/ymmtynk/bDriverM5)　※別リポジトリに移動  
 ・2.5　[iOSアプリ　bDriver2の操作方法](https://github.com/ymmtynk/bCore/wiki/2.5_bDriver2(iOS_App))  
 
 ## 3. bCoreを買う
