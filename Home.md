@@ -24,6 +24,6 @@
  twitterアカウントは[@bCoreBLE](https://twitter.com/bCoreBLE)  
  ハッシュタグは #bCoreBLE です。  
 
-## プライバシーポリシー（個人情報保護方針）
-・[プライバシーポリシー（個人情報保護方針）](https://github.com/ymmtynk/bCore/wiki/PrivacyPolicy)
-
+## 9. その他
+・9.1　[プライバシーポリシー（個人情報保護方針）](https://github.com/ymmtynk/bCore/wiki/PrivacyPolicy)
+・9.2　[著作権等]
