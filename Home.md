@@ -26,4 +26,4 @@
 
 ## 9. その他
 ・9.1　[プライバシーポリシー（個人情報保護方針）](https://github.com/ymmtynk/bCore/wiki/PrivacyPolicy)  
-・9.2　[知的財産権、著作権等]  
+・9.2　[知的財産](https://github.com/ymmtynk/bCore/wiki/9.2_IntellectualProperty)  
