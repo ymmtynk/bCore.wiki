@@ -1,5 +1,5 @@
 # bCore Wiki
-![lets_bCore](https://user-images.githubusercontent.com/19830611/72663146-6675e680-3a32-11ea-87cc-499ea0027e50.jpg)  
+<img width="621" alt="lets_bCore4" src="https://user-images.githubusercontent.com/19830611/161375607-7ceb082e-2205-4298-88f4-74e220507643.png">
 
 ## 1. bCoreモジュールを知る
 ・1.1　[bCore](http://vagabondworks.jp/blog-entry-123.html)　※外部サイトに移動  
