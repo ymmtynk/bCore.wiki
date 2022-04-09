@@ -2,9 +2,7 @@
 <!--<img width="621" alt="lets_bCore4" src="https://user-images.githubusercontent.com/19830611/161375607-7ceb082e-2205-4298-88f4-74e220507643.png">-->
 
 <img width="640" alt="lets_bCore4" src="https://user-images.githubusercontent.com/19830611/161559905-465d14fc-1f8d-4129-b875-d7a840f77dfb.png">  
-  
-<iframe width="560" height="315" src="https://www.youtube.com/embed/VK_NSRCSBiU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>  
-  
+    
 ## 1. bCoreモジュールを知る
 ・1.1　[bCore](http://vagabondworks.jp/blog-entry-123.html)　※外部サイトに移動  
 ・1.2　[bCore1.1](http://vagabondworks.jp/blog-entry-153.html)　※外部サイトに移動  
