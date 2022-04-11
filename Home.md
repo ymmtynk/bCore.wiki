@@ -18,6 +18,7 @@
 ・2.3　[iOSアプリ　bDriverMXの操作方法](https://github.com/ymmtynk/bCore/wiki/2.3_bDriverMX(iOS_App))  
 ・2.4　[物理コントローラー bDriverM5](https://github.com/ymmtynk/bDriverM5)　※別リポジトリに移動  
 ・2.5　[iOSアプリ　bDriver2の操作方法](https://github.com/ymmtynk/bCore/wiki/2.5_bDriver2(iOS_App))  
+・2.6　[iOSアプリ　bSequencerの操作方法](https://github.com/ymmtynk/bCore/wiki/2.6_bSequencer(iOS_App))  
 
 ## 3. bCoreを買う
 ・3.1　[スイッチサイエンス　マーケットプレイス　Vagabond Wokrs](https://www.switch-science.com/catalog/list/624/)　※外部サイトに移動  
