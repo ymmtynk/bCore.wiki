@@ -24,7 +24,7 @@
 ・3.1　[スイッチサイエンス　マーケットプレイス　Vagabond Wokrs](https://www.switch-science.com/catalog/list/624/)　※外部サイトに移動  
 ※ bCore4はクラウドファンディングによる販売を準備中です。  
 
-## 4. bCoreについて聞く  
+## 4. bCoreにつなぐ
 ・4.1　動作状態をLEDの点滅で知る方法  
 ・4.2　電池をつなごう！  
 ・4.3　LEDをつなごう！  
