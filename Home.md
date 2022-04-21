@@ -10,7 +10,7 @@
 ・1.4　[bCoreMX](http://vagabondworks.jp/blog-entry-188.html)　※外部サイトに移動  
 ・1.5　[bCore3](https://github.com/ymmtynk/bCore/wiki/1.5_bCore3)  
 ・1.6　[bCore3β](https://github.com/ymmtynk/bCore/wiki/1.6_bCore3β)    
-・1.7　[bCore4](https://github.com/ymmtynk/bCore/wiki/1.7_bCore4)  ←現行機(2022/04-)  販売開始の準備中
+・1.7　[bCore4](https://github.com/ymmtynk/bCore/wiki/1.7_bCore4)  ←現行機(2022/04-)
  
 ## 2. bCoreアプリを作る、使う
 ・2.1　[bCore Service/Characteristic仕様](https://github.com/ymmtynk/bCore/wiki/2.1._bCoreServiceCharacteristic)  
@@ -22,7 +22,7 @@
 
 ## 3. bCoreを買う
 ・3.1　[スイッチサイエンス　マーケットプレイス　Vagabond Wokrs](https://www.switch-science.com/catalog/list/624/)　※外部サイトに移動  
-※ bCore4は[クラウドファンディングによる販売](https://kibidango.com/1951)を開始します！  
+※ bCore4は[クラウドファンディングによる販売](https://kibidango.com/1951)を開始(2022/4/21/18:00-)します！  
 
 ## 4. bCoreにつなぐ
 ・4.1　動作状態をLEDの点滅で知る方法  
