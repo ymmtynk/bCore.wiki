@@ -25,7 +25,7 @@
 ※ bCore4は[クラウドファンディングによる販売](https://kibidango.com/1951)を開始(2022/4/21/18:00-)します！  
 
 ## 4. bCoreにつなぐ
-・4.1　動作状態をLEDの点滅で知る方法  
+・4.1　[動作状態をLEDの点滅で知る方法](https://github.com/ymmtynk/bCore/wiki/4.1_IndicatorLED)  
 ・4.2　電池をつなごう！  
 ・4.3　LEDをつなごう！  
 ・4.4　サーボをつなごう！  
