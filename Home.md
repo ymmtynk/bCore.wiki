@@ -24,12 +24,13 @@
 ・3.1　[スイッチサイエンス　マーケットプレイス　Vagabond Wokrs](https://www.switch-science.com/catalog/list/624/)　※外部サイトに移動  
 ※ bCore4は[クラウドファンディングによる販売](https://kibidango.com/1951)を開始(2022/4/21/18:00-)します！  
 
-## 4. bCoreにつなぐ
+## 4. bCore4をはじめよう！
 ・4.1　[動作状態をLEDの点滅で知る方法](https://github.com/ymmtynk/bCore/wiki/4.1_IndicatorLED)  
-・4.2　電池をつなごう！  
-・4.3　LEDをつなごう！  
-・4.4　サーボをつなごう！  
-・4.5　モーターをつなごう！  
+・4.2　[電池をつなごう！](https://github.com/ymmtynk/bCore/wiki/4.2_connectBatteries)  
+・4.3　[LEDをつなごう！](https://github.com/ymmtynk/bCore/wiki/4.2_connectLEDs)  
+・4.4　[サーボをつなごう！](https://github.com/ymmtynk/bCore/wiki/4.2_connectServos)  
+・4.5　[モーターをつなごう！](https://github.com/ymmtynk/bCore/wiki/4.2_connectMotoers)  
+その他、疑問質問は気軽にtwitterで聞いてください！  
  twitterアカウントは[@bCoreBLE](https://twitter.com/bCoreBLE)  
  ハッシュタグは #bCoreBLE です。  
 
