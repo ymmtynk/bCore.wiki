@@ -29,9 +29,9 @@
 ## 4. bCore4をはじめよう！
 ・4.1　[動作状態をLEDの点滅で知る方法](https://github.com/ymmtynk/bCore/wiki/4.1_IndicatorLED)  
 ・4.2　[電池をつなごう！](https://github.com/ymmtynk/bCore/wiki/4.2_connectBatteries)  
-・4.3　[LEDをつなごう！](https://github.com/ymmtynk/bCore/wiki/4.2_connectLEDs)  
-・4.4　[サーボをつなごう！](https://github.com/ymmtynk/bCore/wiki/4.2_connectServos)  
-・4.5　[モーターをつなごう！](https://github.com/ymmtynk/bCore/wiki/4.2_connectMotoers)  
+・4.3　[LEDをつなごう！](https://github.com/ymmtynk/bCore/wiki/4.3_connectLEDs)  
+・4.4　[サーボをつなごう！](https://github.com/ymmtynk/bCore/wiki/4.4_connectServos)  
+・4.5　[モーターをつなごう！](https://github.com/ymmtynk/bCore/wiki/4.5_connectMotoers)  
 ・  
 ・  
   
