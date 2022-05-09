@@ -32,8 +32,8 @@
 ・4.3　[LEDをつなごう！](https://github.com/ymmtynk/bCore/wiki/4.3_connectLEDs)  
 ・4.4　[サーボをつなごう！](https://github.com/ymmtynk/bCore/wiki/4.4_connectServos)  
 ・4.5　[モーターをつなごう！](https://github.com/ymmtynk/bCore/wiki/4.5_connectMotoers)  
-・  
-・  
+・4.6 BLEでコントロールしよう！（自前でアプリを書く）  
+・4.7 [Unity（Windows/Android/iOS)から動かそう！](https://github.com/wotakuro/BleGadgetsPluginForUnity)　※外部リンク　  
   
 その他、疑問質問は気軽にtwitterで聞いてください！  
  twitterアカウントは[@bCoreBLE](https://twitter.com/bCoreBLE)  
