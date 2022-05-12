@@ -10,7 +10,7 @@
 ・1.4　[bCoreMX(2017/3-)](http://vagabondworks.jp/blog-entry-188.html)　※外部サイトに移動  
 ・1.5　[bCore3(2019/9-)](https://github.com/ymmtynk/bCore/wiki/1.5_bCore3)  
 ・1.6　[bCore3β(2020/2)](https://github.com/ymmtynk/bCore/wiki/1.6_bCore3β)    
-・1.7　[bCore4(2022/4-)](https://github.com/ymmtynk/bCore/wiki/1.7_bCore4)  ←現行機
+・1.7　[bCore4(2022/4-)](https://github.com/ymmtynk/bCore/wiki/1.7_bCore4)  ←現行機  
 ・1.8　bCore4 pro(202x/xx-) TBD  
  
 ## 2. bCoreアプリを作る、使う
