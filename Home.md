@@ -4,13 +4,14 @@
 <img width="640" alt="lets_bCore4" src="https://user-images.githubusercontent.com/19830611/161559905-465d14fc-1f8d-4129-b875-d7a840f77dfb.png">  
     
 ## 1. bCoreモジュールを知る
-・1.1　[bCore](http://vagabondworks.jp/blog-entry-123.html)　※外部サイトに移動  
-・1.2　[bCore1.1](http://vagabondworks.jp/blog-entry-153.html)　※外部サイトに移動  
-・1.3　[bCore2](http://vagabondworks.jp/blog-entry-186.html)　※外部サイトに移動  
-・1.4　[bCoreMX](http://vagabondworks.jp/blog-entry-188.html)　※外部サイトに移動  
-・1.5　[bCore3](https://github.com/ymmtynk/bCore/wiki/1.5_bCore3)  
-・1.6　[bCore3β](https://github.com/ymmtynk/bCore/wiki/1.6_bCore3β)    
-・1.7　[bCore4](https://github.com/ymmtynk/bCore/wiki/1.7_bCore4)  ←現行機(2022/04-)
+・1.1　[bCore(2015/7-)](http://vagabondworks.jp/blog-entry-123.html)　※外部サイトに移動  
+・1.2　[bCore1.1(2016/4-)](http://vagabondworks.jp/blog-entry-153.html)　※外部サイトに移動  
+・1.3　[bCore2(2016/12-)](http://vagabondworks.jp/blog-entry-186.html)　※外部サイトに移動  
+・1.4　[bCoreMX(2017/3-)](http://vagabondworks.jp/blog-entry-188.html)　※外部サイトに移動  
+・1.5　[bCore3(2019/9-)](https://github.com/ymmtynk/bCore/wiki/1.5_bCore3)  
+・1.6　[bCore3β(2020/2)](https://github.com/ymmtynk/bCore/wiki/1.6_bCore3β)    
+・1.7　[bCore4(2022/4-)](https://github.com/ymmtynk/bCore/wiki/1.7_bCore4)  ←現行機
+・1.8　bCore4 pro(202x/xx-) TBD  
  
 ## 2. bCoreアプリを作る、使う
 ・2.1　[bCore Service/Characteristic仕様](https://github.com/ymmtynk/bCore/wiki/2.1._bCoreServiceCharacteristic)  
