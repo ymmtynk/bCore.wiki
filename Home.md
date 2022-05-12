@@ -35,10 +35,15 @@
 ・4.6　[BLEでコントロールしよう！](https://github.com/ymmtynk/bCore/wiki/4.6_HowToContol_bCoreWithBLE)（自前でアプリを書く）  
 ・4.7　[Unity（Windows/Android/iOS)から動かそう！](https://github.com/wotakuro/BleGadgetsPluginForUnity)　※外部リンク　  
   
+## 7. 便利情報  
+・7.1 便利なお買い物リスト  
+・7.2 ワイヤーとQIコネクタの圧着（極めよ道、悟れよ我）  
+  
+## 8. お問合せ先
 その他、疑問質問は気軽にtwitterで聞いてください！  
  twitterアカウントは[@bCoreBLE](https://twitter.com/bCoreBLE)  
  ハッシュタグは #bCoreBLE です。  
 
-## 9. その他
+## 9. 権利関係(Appleのアプリ審査に対応するため)
 ・9.1　[プライバシーポリシー（個人情報保護方針）](https://github.com/ymmtynk/bCore/wiki/PrivacyPolicy)  
 ・9.2　[知的財産](https://github.com/ymmtynk/bCore/wiki/9.2_IntellectualProperty)  
