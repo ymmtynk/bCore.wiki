@@ -39,6 +39,8 @@
 ## 7. 便利情報  
 ・7.1　[便利なお買い物リスト](https://github.com/ymmtynk/bCore/wiki/7.1_RecommendedList)  
 ・7.2　[ワイヤーとQIコネクタの圧着](https://github.com/ymmtynk/bCore/wiki/7.2_CrimpingWire)  
+・7.3　[小型廉価サーボの動作比較](https://github.com/ymmtynk/bCore/wiki/7.3_LowCostSmallServos)  
+
   
 ## 8. お問合せ先
 その他、疑問質問は気軽にtwitterで聞いてください！  
