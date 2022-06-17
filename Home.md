@@ -26,7 +26,7 @@
 
 ## 3. bCoreを買う
 ・3.1　[スイッチサイエンス　マーケットプレイス　Vagabond Wokrs](https://www.switch-science.com/catalog/list/624/)　※外部サイトに移動  
-※ bCore4は[クラウドファンディングによる販売](https://kibidango.com/1951)を開始(2022/4/21/18:00-)します！  
+※ bCore4[クラウドファンディング](https://kibidango.com/1951)は523% ¥1,125,980 216人を達成して終了しました。(2022/6/16)  
 
 ## 4. bCore4をはじめよう！
 ・4.1　[動作状態をLEDの点滅で知る方法](https://github.com/ymmtynk/bCore/wiki/4.1_IndicatorLED)  
