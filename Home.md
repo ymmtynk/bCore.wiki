@@ -40,7 +40,8 @@
 ・4.7　[Unity（Windows/Android/iOS)から動かそう！](https://github.com/wotakuro/BleGadgetsPluginForUnity)　※外部リンク　  
   
 ## 5. ブロックプログラミングでbCoreをつかう！
-・5.1 [ブロックプログラミング（つくるっち）をbCoreに繋ぐ方法]()
+・5.1 [ブロックプログラミング（つくるっち）でbCoreをプログラミング操作する方法　PC編](https://github.com/ymmtynk/bCore/wiki/5.1_How2StartBPonPC)
+・5.2 [ブロックプログラミング（つくるっち）でbCoreをプログラミング操作する方法　iPad編](https://github.com/ymmtynk/bCore/wiki/5.2_How2StartBPoniPad)
   
 
 ## 7. 便利情報  
