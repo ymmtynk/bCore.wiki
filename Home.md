@@ -27,7 +27,9 @@
 ## 3. bCoreを買う
 ・3.1　[スイッチサイエンス　マーケットプレイス　Vagabond Wokrs](https://www.switch-science.com/catalog/list/624/)　※外部サイトに移動  
 ※ bCore4[クラウドファンディング](https://kibidango.com/1951)は523%/¥1,125,980/216人を達成して終了しました。(2022/6/16)  
-
+現在bCoreは第4世代から第5世代への切替時期のため在庫なしで販売されておりません。  
+第5世代bCore5の発売は、2024年の桜の時期（九州の桜か、シベリアの桜かは不明）の予定です。  
+  
 ## 4. bCore4をはじめよう！
 ・4.1　[動作状態をLEDの点滅で知る方法](https://github.com/ymmtynk/bCore/wiki/4.1_IndicatorLED)  
 ・4.2　[電池をつなごう！](https://github.com/ymmtynk/bCore/wiki/4.2_connectBatteries)  
@@ -37,6 +39,10 @@
 ・4.6　[BLEでコントロールしよう！](https://github.com/ymmtynk/bCore/wiki/4.6_HowToContol_bCoreWithBLE)（自前でアプリを書く）  
 ・4.7　[Unity（Windows/Android/iOS)から動かそう！](https://github.com/wotakuro/BleGadgetsPluginForUnity)　※外部リンク　  
   
+## 5. ブロックプログラミングでbCoreをつかう！
+・5.1 [ブロックプログラミング（つくるっち）をbCoreに繋ぐ方法]()
+  
+
 ## 7. 便利情報  
 ・7.1　[便利なお買い物リスト](https://github.com/ymmtynk/bCore/wiki/7.1_RecommendedList)  
 ・7.2　[ワイヤーとQIコネクタの圧着](https://github.com/ymmtynk/bCore/wiki/7.2_CrimpingWire)  
